@@ -1,5 +1,5 @@
 Line 1: Linux basics
-Line 2: Git basics
+Line 2: Git workflow basics
 Line 3: Networking basics
 Line 4: Cloud basics
 Line 5: DevOps basics
